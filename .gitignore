@@ -1,0 +1,7 @@
+/mini-shell
+
+# Object files
+*.o
+
+# Archiving
+src.zip
